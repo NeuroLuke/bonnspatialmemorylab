@@ -18,7 +18,7 @@ organizations:
     url: 'https://www.uni-bonn.de/en/home?set_language=en'
 
 # Short bio (displayed in user profile at end of posts)
-bio: My research interests focus on the neurobiological foundations of spatial navigation and memory.
+bio: Neurobiological foundations of human spatial cognition.
 
 interests:
   - Cognitive neuroscience
@@ -68,4 +68,4 @@ user_groups:
   - Researchers
 ---
 
-Lukas Kunz is a professor of cognitive and translational neuroscience at the University of Bonn Medical Center. His research interests focus on the neurobiological foundations of spatial navigation and memory in humans. He leads the Bonn Spatial Memory Lab, which performs human single-neuron recordings, intracranial EEG, and functional magnetic resonance imaging while humans perform spatial navigation and memory tasks.
+Lukas Kunz is a professor of cognitive and translational neuroscience at the University Hospital Bonn. His research interests focus on the neurobiological foundations of spatial cognition in humans. He leads the Bonn Spatial Memory Lab, which performs human single-neuron recordings, intracranial EEG, and functional magnetic resonance imaging while humans perform cognitive tasks.
